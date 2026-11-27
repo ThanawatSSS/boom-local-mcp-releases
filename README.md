@@ -4,6 +4,14 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.3
+
+- **No more growing memory or hangs:** a long session no longer makes Boom slowly take more memory until it slows down; 0.7.3 stops that growth.
+- **Approval history says which app asked:** the approval list and the activity feed name the app, not "ChatGPT" for every request.
+- **Boom Control, same look:** the page you know, rebuilt so it stays correct as it grows.
+- **The old 0.5 upgrade track is gone:** Boom installs and updates on the fresh native track only; nothing is asked of an install that already runs.
+- After updating, press Refresh on Boom's connector in ChatGPT once (tool schemas changed).
+
 ## 1. Install (Windows 10/11)
 
 1. Download `BoomSetup-<version>-r<N>.exe` from [the latest release](https://github.com/ThanawatSSS/boom-local-mcp-releases/releases/latest).
