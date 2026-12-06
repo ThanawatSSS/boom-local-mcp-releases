@@ -1,8 +1,18 @@
 # Boom Local MCP — user guide
 
-Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Office and code, from the chat on your computer or your phone. Safety lives in Boom itself: anything with a real effect (deleting files, pushing to Git, closing a window) waits for your approval first.
+Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Office and code, from the chat on your computer or your phone. Safety lives in Boom itself: Boom runs in Automation mode (the default) or Strict mode, where you choose how much waits for your approval; in Automation a Recycle Bin delete needs no card but Boom lists every file it moved; permanent deletion always asks.
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
+
+## What's new in 0.7.4
+
+- **Automation stops less:** Recycle Bin deletes run but list every file they moved (never a silent delete); web submit and send run; typing and keys into any app need no card; `git_push` needs your confirming words in the chat. Still asks: payments and purchases, permanent delete, creating a GitHub repo, creating a scheduled task, sending data out to the web.
+- **Screen work without taking your mouse:** Boom presses, types, selects and scrolls in a window in the background first (a window message, then UI Automation) and uses the real mouse only when it must. The task card says "background" or "screen".
+- **64 steps per batch**, and typing and sending in chat apps (ChatGPT, Claude); approval buttons in AI apps are still never pressed.
+- **Boom's browser works on any site** (Boom's own profile, never yours), with console and network diagnostics that strip secrets.
+- **Code mode:** MXC 1.2.0 sandbox and update buttons for MXC, Git, Node.js and Python in Settings.
+- **MCPs Hub:** a slow first start (npx, mcp-remote) is no longer cut off at 30 s, and Boom Control shows servers that fail to start.
+- After updating, press Refresh on Boom's connector in ChatGPT once (tool schemas changed).
 
 ## What's new in 0.7.3
 
@@ -43,7 +53,7 @@ Open a new chat and type `check Boom health`. After every Boom update, refresh t
 | Browser | `Play any song in the YouTube Music tab in Brave` | Boom finds the tab directly |
 | Files | `Create notes.txt in Documents saying "meeting Monday"` | A file where you said |
 | Your apps' MCP | `Add the Blender MCP that Claude Code has to Boom` | Boom imports it, checks for conflicts, and every AI app on Boom can use it |
-| Delete | `Delete report-old.txt in Documents` | An approval card, then the Recycle Bin (restorable) |
+| Delete | `Delete report-old.txt in Documents` | To the Recycle Bin, restorable (Automation: no card, every file listed · Strict: an approval card) |
 | Delete by rule | `Delete the .tmp files in Downloads older than Oct 1 except keep.tmp` | GPT restates the rule; one card shows the count, folders and the full list |
 | Excel | `Open budget.xlsx in Documents and total column C` | Reads and writes the sheet without the mouse |
 | Code / Git | `Run git status in my-app and summarize the changes` | A summary; pushing needs approval |
