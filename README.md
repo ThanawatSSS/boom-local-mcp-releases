@@ -4,6 +4,14 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.5
+
+- **Background screen work stays in the background:** pressing a button, picking an item, ticking a box, opening a section, setting a text box and scrolling no longer bring that app to the front or take your typing. The cause was Windows' UI Automation setting focus on the control before each action; Boom now turns that off. Measured while typing in another window, on Paint, Calculator, a page in Edge, File Explorer, Word, Excel and WinForms/WPF apps: no keys lost, the app never in front.
+- **Honest where it cannot:** keys and typing at the caret in modern apps, and clicks or drags on a canvas, still need the real keyboard and mouse. Boom sends them only when you pause, and the result says when an app came forward. `cu_status` shows `background_keeps_focus`.
+- **Presses and values that did nothing now take effect:** Paint's tool buttons, expanders and list items in WPF apps, Word's Font Size box.
+- **Keys go to the control you name:** `key` and `type_text` with a target put the keyboard focus on that control first.
+- After updating, press Refresh on Boom's connector in ChatGPT once (tool texts changed).
+
 ## What's new in 0.7.4
 
 - **Automation stops less:** Recycle Bin deletes run but list every file they moved (never a silent delete); web submit and send run; typing and keys into any app need no card; `git_push` needs your confirming words in the chat. Still asks: payments and purchases, permanent delete, creating a GitHub repo, creating a scheduled task, sending data out to the web.
