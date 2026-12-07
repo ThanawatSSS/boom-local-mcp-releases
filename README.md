@@ -4,6 +4,16 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.6
+
+- **Your own browser, in the background:** the AI can now work in the browser you are signed in to, in tabs Boom opens itself (a tab group named "Boom"), while you keep working: no window comes forward and your mouse and keyboard are not used. It runs through a small extension that ships with Boom. Measured on Brave with the tab not showing, the window behind and the window minimized: the browser was never in front and Windows saw no input. Chrome and Edge use the same extension and are not measured yet.
+- **Easy setup in Boom Control:** the new page "เบราว์เซอร์" (Browser) walks through five steps, about a minute per browser: open the Extensions page, turn on Developer mode, "Load unpacked" with the folder Boom shows, then paste a one-time pairing code. You can limit Boom to a list of sites there, and remove a browser at any time.
+- **What Boom does not do there:** it does not read or touch your other tabs; banking and payment sites, pages on this PC and password fields are always refused; on ChatGPT and Claude it only reads, types into the message box and sends, and never presses an approval button. Actions that need your approval still ask.
+- **Limits of this first version:** no real key presses, drags or file uploads, and no pages inside frames; a site that only accepts real input may not react. A picture of the page is given only while Boom's tab is the one showing.
+- **Watch Boom's own browser:** `browser_session` with `visible` opens Boom's browser in a window kept behind your work, with Boom's own pointer drawn on the page.
+- Browser sessions open faster (finding the installed browsers took 6 seconds on a busy PC, now under 0.1), and `cu_app_launch` finds Character Map by name.
+- After updating, press Refresh on Boom's connector in ChatGPT once (tool texts changed).
+
 ## What's new in 0.7.5
 
 - **Background screen work stays in the background:** pressing a button, picking an item, ticking a box, opening a section, setting a text box and scrolling no longer bring that app to the front or take your typing. The cause was Windows' UI Automation setting focus on the control before each action; Boom now turns that off. Measured while typing in another window, on Paint, Calculator, a page in Edge, File Explorer, Word, Excel and WinForms/WPF apps: no keys lost, the app never in front.
