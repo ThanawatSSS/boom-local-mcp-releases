@@ -4,6 +4,18 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.7
+
+- **Works better with Gemini (web) and Antigravity:** apps that do not show Boom's cards (such as Gemini on the web) get a shorter tool list without the tools only a card can use (78 down to 56), so the AI stops calling the wrong ones.
+- **Approvals in apps without cards:** when the AI wants to ask you before a risky step (`ask_user`), it asks in the chat. Actions Boom always asks about (such as a permanent delete) are decided in Boom Control, or by pasting the line the AI gives you into ChatGPT and pressing Boom's card there.
+- **Antigravity:** Boom's approval card shows in the conversation; approve or deny it right there.
+- **Safer:** an app that shows no cards can no longer approve its own request through the card's tools, and Boom never presses the approve or permission buttons of Antigravity or of Gemini's web page.
+- **ChatGPT switch:** in Boom Control, page "แอป AI" (AI apps), turn ChatGPT's access to Boom off, and on again at any time.
+- **A new Boom Control:** buttons and switches answer clearly when you point and press, short movement (off when Windows is set to reduce motion), one look in light and dark. The bar Boom shows while it uses the screen is redrawn, sharper, with buttons that react.
+- **Ten pages instead of fifteen:** "หน้าจอ" (Screen) holds screen control, the live view and protected windows; "MCP และ Skill"; "ตั้งค่าและอัปเดต" (Settings and updates) holds workspaces, tool readiness, updates and Code mode; ChatGPT's settings are on "แอป AI"; the background browser switch is on "เบราว์เซอร์" (Browser).
+- Thai text from programs Boom runs (such as Python) no longer fails · `read_file` reads scripts (.js .ps1 .bat .cmd) as text and reads past 500 lines (Boom still never opens or sends a script) · a browser press that moves to a new page answers with the new page instead of an error.
+- After updating, press Refresh on Boom's connector in ChatGPT once and restart the other AI apps connected to Boom (tool texts changed).
+
 ## What's new in 0.7.6
 
 - **Your own browser, in the background:** the AI can now work in the browser you are signed in to, in tabs Boom opens itself (a tab group named "Boom"), while you keep working: no window comes forward and your mouse and keyboard are not used. It runs through a small extension that ships with Boom. Measured on Brave with the tab not showing, the window behind and the window minimized: the browser was never in front and Windows saw no input. Chrome and Edge use the same extension and are not measured yet.
