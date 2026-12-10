@@ -4,6 +4,17 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.8
+
+- **The MCPs Hub is now its own program, written in Rust** (`boom-hub.exe`). It starts and talks to the apps' MCP servers (SketchUp, Blender and others) for every AI app connected to Boom. Your servers, their settings and their secrets carry over as they are; nothing needs to be added again. If a server or the hub itself stops, the next call starts it again.
+- **The MCP page shows updates correctly:**
+  - a server an AI updated no longer stays under "Boom ตรวจเองไม่ได้" (Boom can't check);
+  - online services (such as Stitch) count as current, since their provider updates them;
+  - GitHub releases are matched by their own tag names, so servers whose releases share a repository are checked right;
+  - Boom's own servers update with one click, and the update checks Boom's signature before it installs.
+- **SketchUp:** the SketchUp server that was built into Boom is removed. Use Boom SketchUp MCP instead (released on its own, `sketchup-mcp-v0.2.0` on the releases page): Boom's own SketchUp extension starts with SketchUp, and one call takes about 14 ms instead of about 110 ms. An old entry stays on the MCP page, unused, until you remove it.
+- After updating, press Refresh on Boom's connector in ChatGPT once and restart the other AI apps connected to Boom (tool texts changed).
+
 ## What's new in 0.7.7
 
 - **Works better with Gemini (web) and Antigravity:** apps that do not show Boom's cards (such as Gemini on the web) get a shorter tool list without the tools only a card can use (78 down to 56), so the AI stops calling the wrong ones.
