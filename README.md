@@ -4,6 +4,10 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.11
+
+- **Boom Control opens again after an update.** On 0.7.9 and 0.7.10, Boom Control could stay on "Boom ยังไม่พร้อม (LIFECYCLE_OPERATION_REJECTED)" while Boom itself was READY: Boom refused requests from any program whose launcher had already closed. Boom now checks who is calling the same way 0.7.8 did, and Boom Control connects whether you open it from the Start menu or after an update.
+- **Updating from 0.7.9 or 0.7.10 works even when that version refuses to stop.** If the old version refuses, Setup stops it once on its own, but only when nothing is running in Boom; then it updates and starts 0.7.11.
 ## What's new in 0.7.10
 
 - **Updates no longer stop while the MCPs Hub is open.** After an AI had used an app's MCP server, the hub (`boom-hub.exe`) kept running and Boom refused to stop for the update ("ตัวติดตั้งหยุดโดยไม่มีผลลัพธ์"). Boom now closes the hub first when no MCP call is running, then updates. If an MCP call is still running, the update waits and tells you so; nothing is cut off.
