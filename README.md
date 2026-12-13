@@ -4,6 +4,14 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.9
+
+- **Boom's start-up and Setup are now written in Rust.** The Supervisor that starts Boom and keeps it running (`Boom Runtime Supervisor`), and the installer and updater (`BoomSetup.exe`), are new Rust programs; the PowerShell setup script is gone. Updates still check Boom's signature before anything is installed, and a repaired update can still be rolled back.
+- **Boom runs without the Tunnel.** Boom starts on its own for the AI apps on this PC (Claude, Codex, Gemini and others); the Tunnel to ChatGPT is an optional part that starts beside it when you use it.
+- **Choose where Boom is installed.** Setup lets you pick the install folder, and an installed Boom can be moved later. Your connections, history and settings move with it.
+- **Extras are your choice.** Parts that come with Boom (Boom SketchUp MCP, Code mode) are options in Setup, off unless you turn them on.
+- After updating, press Refresh on Boom's connector in ChatGPT once and restart the other AI apps connected to Boom.
+
 ## What's new in 0.7.8
 
 - **The MCPs Hub is now its own program, written in Rust** (`boom-hub.exe`). It starts and talks to the apps' MCP servers (SketchUp, Blender and others) for every AI app connected to Boom. Your servers, their settings and their secrets carry over as they are; nothing needs to be added again. If a server or the hub itself stops, the next call starts it again.
