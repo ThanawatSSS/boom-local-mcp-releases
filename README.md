@@ -4,6 +4,11 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.10
+
+- **Updates no longer stop while the MCPs Hub is open.** After an AI had used an app's MCP server, the hub (`boom-hub.exe`) kept running and Boom refused to stop for the update ("ตัวติดตั้งหยุดโดยไม่มีผลลัพธ์"). Boom now closes the hub first when no MCP call is running, then updates. If an MCP call is still running, the update waits and tells you so; nothing is cut off.
+- Updating from 0.7.8 or 0.7.9 works the same way.
+
 ## What's new in 0.7.9
 
 - **Boom's start-up and Setup are now written in Rust.** The Supervisor that starts Boom and keeps it running (`Boom Runtime Supervisor`), and the installer and updater (`BoomSetup.exe`), are new Rust programs; the PowerShell setup script is gone. Updates still check Boom's signature before anything is installed, and a repaired update can still be rolled back.
