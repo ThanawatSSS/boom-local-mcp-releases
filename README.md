@@ -4,6 +4,12 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.12
+
+- **A clearer task card.** The card now shows what actually happened: files changed (with lines added and removed), commands run and whether they passed, tests, lint and builds counted as checks, apps and websites used, approvals and errors. It has four statuses: กำลังทำ (working), รอคุณ (an approval waits for you), จบช่วงแล้ว (quiet for 30 minutes; it picks up again if the work goes on) and หยุดแล้ว (stopped). A card opens only when real work starts, not when the AI only looks, and its title follows the work, for example "Claude Code · แก้ 3 ไฟล์ใน boom-setup". Boom Control's overview shows only work that is going on or waiting for you. Commands and errors on the card have passwords, tokens and keys removed.
+- Your old cards are kept. Boom backs up the task database once, then shows old cards with the new statuses.
+- **No more "อัปเดตไม่สำเร็จ" after an update that worked.** Boom Control could say "ตัวติดตั้งหยุดโดยไม่มีผลลัพธ์" although the update had finished, because a program Setup started kept the update log locked. Setup no longer passes the log on, and Boom Control can read it while it is open.
+
 ## What's new in 0.7.11
 
 - **Boom Control opens again after an update.** On 0.7.9 and 0.7.10, Boom Control could stay on "Boom ยังไม่พร้อม (LIFECYCLE_OPERATION_REJECTED)" while Boom itself was READY: Boom refused requests from any program whose launcher had already closed. Boom now checks who is calling the same way 0.7.8 did, and Boom Control connects whether you open it from the Start menu or after an update.
