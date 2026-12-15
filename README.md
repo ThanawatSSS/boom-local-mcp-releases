@@ -4,6 +4,13 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.13
+
+- **Move Boom's program or data to another drive from Boom Control.** Settings → "ที่เก็บโปรแกรมและข้อมูล" shows both folders, their size and the free space, and moves either one after a check (a fixed NTFS drive, enough space, an empty folder, no work in progress). Boom stops for a moment, copies and verifies, starts from the new place, and deletes the old folder only after that. If anything fails it goes back to the old place with nothing lost. "ย้ายกลับที่เดิม" brings a folder back to its default place. After moving the program, open your AI apps again once; if a browser is paired, press "Load unpacked" in its Extensions page and choose the new `ui\browser-extension` folder, without removing the old entry first, and the pairing stays.
+- **Boom no longer stays locked after a stopped command.** When a command had to be stopped on a busy PC and Boom could not yet prove that everything it started had ended, Boom refused all new work until someone confirmed it on a page few could find. Boom now checks again by itself and goes on as soon as it is proven; if it cannot prove it, the overview shows what to check and a "ปลดล็อก" button.
+- **Browser extension.** A command sent right after the extension reloaded could be lost; it now waits for the extension. Removing a browser in Boom Control now also clears the pairing in that browser. Keep the browser's Developer mode on: the browser turns the extension off at its next reload otherwise.
+- If Boom has to end a stuck runtime, it now saves where it was stuck, for diagnosis. A failed install from BoomSetup now leaves its error in a log file.
+
 ## What's new in 0.7.12
 
 - **A clearer task card.** The card now shows what actually happened: files changed (with lines added and removed), commands run and whether they passed, tests, lint and builds counted as checks, apps and websites used, approvals and errors. It has four statuses: กำลังทำ (working), รอคุณ (an approval waits for you), จบช่วงแล้ว (quiet for 30 minutes; it picks up again if the work goes on) and หยุดแล้ว (stopped). A card opens only when real work starts, not when the AI only looks, and its title follows the work, for example "Claude Code · แก้ 3 ไฟล์ใน boom-setup". Boom Control's overview shows only work that is going on or waiting for you. Commands and errors on the card have passwords, tokens and keys removed.
