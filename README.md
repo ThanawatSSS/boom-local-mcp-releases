@@ -4,6 +4,16 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.14
+
+- **The AI sees why a terminal command failed.** In `terminal_run`, an error and what a program wrote to its error output were lost, so the AI saw only "failed". It now sees the whole message, and when a download fails it is told the Boom terminal has no network, so it uses another way instead of trying again.
+- **A long MCP call is no longer cut off.** The MCPs Hub stopped an app's MCP server that had been quiet for 15 minutes even while a call to it was still running (a long render, for example). A server with a call in progress now stays open.
+- **One store for approvals.** The approval history and the results of approved actions are now kept together in `approvals.sqlite3`. Boom moves the old records there by itself on the first start, keeps a backup of the old files, and keeps your approval mode.
+- **Clearer installs and updates.** If the folder you choose makes a path too long for Windows, setup says so and suggests a shorter folder, before it changes anything. An update or rollback no longer leaves empty folders behind.
+- **Boom Control opens again after an update.** It sometimes stayed closed after an update, because it still saw the update as running. It now opens in the tray as soon as the update is done.
+- **Boom Control says when it ignored a click.** Boom Control does not take clicks or keys sent by a program, such as a remote-desktop app, so an AI can never press its buttons. It now tells you when it ignored one, so you know to use this PC's own mouse and keyboard.
+- Inside, Boom's code was reorganised by job, with tests that keep it that way. Nothing changes in how you use it.
+
 ## What's new in 0.7.13
 
 - **Move Boom's program or data to another drive from Boom Control.** Settings → "ที่เก็บโปรแกรมและข้อมูล" shows both folders, their size and the free space, and moves either one after a check (a fixed NTFS drive, enough space, an empty folder, no work in progress). Boom stops for a moment, copies and verifies, starts from the new place, and deletes the old folder only after that. If anything fails it goes back to the old place with nothing lost. "ย้ายกลับที่เดิม" brings a folder back to its default place. After moving the program, open your AI apps again once; if a browser is paired, press "Load unpacked" in its Extensions page and choose the new `ui\browser-extension` folder, without removing the old entry first, and the pairing stays.
