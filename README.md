@@ -4,6 +4,14 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.15
+
+- **Boom Control tells the truth when the PC has just started or is busy.** It used to show a red "cannot reach Boom" while Boom was only slow. It now says it is connecting, or that Boom is slow because the PC is busy, and during a restart it says Boom is stopping or starting. Data shows much sooner: the page no longer stacks requests and reuses what has not changed.
+- **A refused restart or stop changes nothing.** When Boom refused because work was still running, it had already closed the ChatGPT connection. Now everything goes on as before, and Boom Control says in Thai why it could not.
+- **Boom no longer blocks its own restart.** The programs Boom starts to read a version (git, node, python) could make it refuse to restart. It now asks once and ends them before it stops.
+- **The diagnostics button finishes in seconds.** It took minutes, and some places still showed the Windows user name; now all are hidden.
+- Boom records who asked for a start, stop or restart, how it ended, and which page was slow and why, for diagnosis.
+
 ## What's new in 0.7.14
 
 - **The AI sees why a terminal command failed.** In `terminal_run`, an error and what a program wrote to its error output were lost, so the AI saw only "failed". It now sees the whole message, and when a download fails it is told the Boom terminal has no network, so it uses another way instead of trying again.
