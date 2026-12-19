@@ -1,6 +1,6 @@
 # Boom Local MCP — แผนงาน (Roadmap)
 
-อัปเดต 2026-12-17 · รุ่นล่าสุดที่ปล่อยแล้ว: 0.7.15 (r82, 0.7.15-1) · [English below](#english)
+อัปเดต 2026-12-20 · รุ่นล่าสุดที่ปล่อยแล้ว: 0.7.16 (r83, 0.7.16-1) · [English below](#english)
 
 แผนนี้บอกลำดับงาน ไม่ใช่วันที่ แต่ละเรื่องจะออกแบบให้เสร็จก่อนเขียนโค้ด และไม่มีเรื่องไหนลดความปลอดภัยของ Boom: การอนุมัติ การบันทึกทุกคำสั่ง และการตัดสินใจสุดท้ายของคุณยังอยู่ใน Boom เสมอ
 
@@ -16,6 +16,12 @@
 ทดลองแล้ว: เก้าอี้ตัวเดียวกันทำสองแบบ แบบที่ใช้ Know-how ได้งานที่ใช้จริงได้ ส่วนแบบที่ไม่ใช้ได้แค่ Mock-up และรุ่นละเอียดพิเศษ ข้อต่อทุกจุดเข้ากันพอดี ไม่มีชิ้นไหนทับกัน ถอดเข้าออกได้ครบทุกขั้น
 
 ดูวิธีใช้ในคู่มือ หัวข้อ 7
+
+## ปล่อยแล้วใน 0.7.16: AI ไม่ต้องดูใหม่เมื่อหน้าเปลี่ยน เครื่องมือนักพัฒนาในเบราว์เซอร์ และการ์ดงานบอกงานจริง
+
+ดูรายละเอียดใน [README_TH.md](README_TH.md) หัวข้อ "มีอะไรใหม่ใน 0.7.16"
+
+รวมถึง: AI ไม่ต้องดูใหม่เมื่อหน้าเว็บหรือหน้าต่างเปลี่ยน, เครื่องมือนักพัฒนาในเบราว์เซอร์ของ Boom (`browser_devtools`), การ์ดงานบอกงานจริงและการตรวจ, การอนุมัติเห็นตรงกันทุกที่ และสาเหตุที่ชัดขึ้นเมื่อคำสั่งหรือการลบไม่สำเร็จ
 
 ## ปล่อยแล้วใน 0.7.15: Boom Control บอกตามจริงตอนเครื่องทำงานหนัก และเริ่มใหม่ที่ถูกปฏิเสธไม่ทำให้อะไรหยุด
 
@@ -335,7 +341,13 @@ r59 รวมทุกอย่างของ r58 ซึ่งไม่ได�
 
 ## English
 
-Updated 2026-12-17 · latest release: 0.7.15 (r82, 0.7.15-1)
+Updated 2026-12-20 · latest release: 0.7.16 (r83, 0.7.16-1)
+
+### Released in 0.7.16: no second look when a page changes, browser developer tools, and task cards that name the real work
+
+Details: "What's new in 0.7.16" in [README.md](README.md).
+
+Also: the AI no longer looks again when a page or window changes, developer tools in Boom's own browser (`browser_devtools`), task cards that name the real work and its checks, one approval read the same everywhere, and clearer reasons when a command or delete fails.
 
 ### Released in 0.7.15: honest Boom Control on a busy PC, and a refused restart stops nothing
 
