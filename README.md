@@ -4,6 +4,18 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.16
+
+- **Boom Control shows only text that is really there.** When Boom's answer had no text for a field, Boom Control showed the name of the next field instead: after a restart the log read `restart ended: READY (failure_stage)`, and the bar Boom shows while it uses the screen could put "done" as the title of a task that had none. It now shows a value only when it is real text.
+- Inside, Boom's code is now arranged in layers that never reach upward and with no import loops left, and the tests keep fewer temporary files and clean up after themselves. Nothing changes in how you use it.
+
+- **The AI no longer has to look again when a page or window changes.** In the browser, when a page redraws, Boom finds the same element again by itself (same page, same name and role) and carries on; when it cannot, it gives the AI the fresh list at once. On the desktop, after a window is resized or a button is redrawn in the same window, Computer Use finds the same button and presses it. Every safety check still runs on what it found, and a step you approved is never carried past a change.
+- **Developer tools for the AI in Boom's own browser** (`browser_devtools`): console messages, page errors with their stack, network requests, the page's speed, CSS selectors and reload. It runs JavaScript only on a site you are developing on this PC (localhost, *.test), never reads cookies or site storage, and does nothing in your own signed-in browser.
+- **Task cards say what was really done:** titles name the work ("แก้ 3 ไฟล์", "รันสคริปต์ Python") and never show code; a test, lint or build run anywhere counts as a check; Boom Control shows whether the last change was checked and whether it passed.
+- **An approval reads the same everywhere.** Decided in one place, every other place shows it and refuses a second press; the local approval page no longer says "failed" when it was decided elsewhere.
+- **Clearer reasons when a command or delete fails:** `terminal_run` and `shell_safe` give a named reason instead of a bare failure, a program that wrote to its error stream is no longer counted as failed, and a Recycle Bin refusal says why in Thai and English (the item stays where it was).
+- Boom now counts a failed tool result as failed in its records and on task cards (before, some errors were counted as successes).
+
 ## What's new in 0.7.15
 
 - **Boom Control tells the truth when the PC has just started or is busy.** It used to show a red "cannot reach Boom" while Boom was only slow. It now says it is connecting, or that Boom is slow because the PC is busy, and during a restart it says Boom is stopping or starting. Data shows much sooner: the page no longer stacks requests and reuses what has not changed.
