@@ -4,6 +4,14 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.7.17
+
+- **Sharing the screen with Boom is smoother.** Before Boom uses your mouse and keyboard it always counts down 3…2…1 on screen (and again after 30 seconds without using them). While Boom works, moving the mouse or typing makes it step aside at once: the bar says "คุณกำลังใช้อยู่ Boom รอ" and Boom carries on by itself when you stop. The old 20-second question is gone. If the screen changed meanwhile, Boom looks again before its next step.
+- **Two ways to stop Boom:** hold Esc for 1 second, or press "หยุด Boom" on the bar; press "ให้ Boom ทำต่อ" when you are ready. If Boom was only working in the background, it goes back to the background with no countdown.
+- **Only Boom Control can stop or resume Boom.** A program the AI runs cannot press those for you; Boom refuses it and records the attempt.
+- **New option: Boom's browser in Rust (experimental)**, turned on in Boom Control. The default stays the same; if the Rust one fails, Boom goes back to the old one and says why.
+- Inside, the part that shares the screen (`boom-screen.exe`) and part of the browser now run in Rust, each proven by calling the old and new code with the same inputs and getting the same answers.
+
 ## What's new in 0.7.16
 
 - **Boom Control shows only text that is really there.** When Boom's answer had no text for a field, Boom Control showed the name of the next field instead: after a restart the log read `restart ended: READY (failure_stage)`, and the bar Boom shows while it uses the screen could put "done" as the title of a task that had none. It now shows a value only when it is real text.
