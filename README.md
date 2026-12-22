@@ -4,6 +4,32 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.8.0
+
+- **One blocked step no longer stops the whole screen.** When Boom cannot tell whether a press went through, it stops only what it must. The AI says why in the chat, so you see it on your phone too, and you unlock it in Boom Control.
+- **Stopping or updating Boom no longer closes apps an MCP server opened** (such as SketchUp). Boom refuses the stop and names the app, so you can save your work first.
+- **When a command ends, Boom tells the AI which programs it closed with it**, so a program you wanted to keep does not disappear without a word.
+- **Real mouse and keyboard steps work again.** In 0.7.17 the installed Boom refused them (`SCREEN_UNAVAILABLE`); only background clicks worked. The AI can now also read back the whole text of apps such as Notepad to check what it typed.
+- **You can move the mouse while Boom works.** Boom waits until you stop, checks that the window and field are the same, and goes on where it was, without typing anything twice. If you click or type, the AI looks at the screen again first. Hold Esc for a second or press the stop button to stop it.
+- **A stop now waits for you.** After Esc or the stop button, Boom stays stopped until you choose; before, it freed itself after a few seconds. The bar has two buttons: "ให้ Boom ทำต่อ" (go on; then tell the AI in the chat to continue) and the new "ยกเลิกงาน" (cancel; Boom tells the AI not to go on with that work).
+- **When a web page does not open, the AI knows why**: no such site, a refused connection, an HTTPS problem, or a link that is a file, so it can tell you. With the experimental Rust browser, one page that failed used to end the whole browser session; now the work goes on.
+- **Boom uses less of your PC while it waits.** It looks for changes instead of reading everything again and again.
+- **Boom Control shows the newest state.** After several quick changes in a row, task cards and the approval history could show older data for a while.
+- **One app's lost connection no longer cuts off the others.** An app that closed at the wrong moment could stop every local app from reaching Boom until Boom was started again. Boom now repairs its internal connections itself.
+- **When typing stops half-way, the AI is told how much was typed**, so it does not type it twice.
+- **New option: Excel through Rust (experimental)**, turned on in Boom Control. The default stays the same.
+- **Boom stays up in two cases where it used to stop:** a program closing just as Boom reads its list of programs, and a process Windows does not let Boom read (this one used to cut the ChatGPT connection). A browser that is slow to close is now closed properly too.
+- **Protected apps stay protected while they update themselves.** An app that renamed its own running file could lose its protection: its window title could reach the AI, and with the experimental Rust option its picture too.
+- **Better check of Blender models.** Parts that only touch are no longer reported as passing through each other, and real overlaps, such as two walls sharing a corner, are found and measured.
+- **Boom starts by itself after a PC restart.** When the PC was still busy and Boom did not start within 90 seconds, it stayed stopped until you started it again. It now tries again by itself and records which step it was stuck on.
+- **New option: Computer Use in Rust (experimental)**, turned on in Boom Control. The default stays the same. Every safety rule is the same, and the window is checked once more right before a press. If the new one fails, Boom goes back to the old one; a press that was cut off is never sent again.
+- **Approval buttons are now really protected from access keys.** Boom read a button's access key (such as Alt+A) from the wrong place, so the check missed some. It reads the right one now.
+- **No stuck mouse button or key.** If you move the mouse while Boom is dragging or holding a key, Boom lets go at once.
+- **The AI chooses the language of its code** in `run_code`: Python, Node, Bun, PowerShell, Ruby or Go, whichever is on your PC, inside the same sandbox for all of them.
+- **Work folders inside Windows' Temp folder work with every tool.** The rest of AppData stays protected.
+- **Codex's cards say Codex**, and Boom Control is in Thai where it still showed English (update messages, tool names, the protected-windows page).
+- Inside, everything that sends mouse and keyboard input now runs in Rust, and 8 unused libraries are gone.
+
 ## What's new in 0.7.17
 
 - **Sharing the screen with Boom is smoother.** Before Boom uses your mouse and keyboard it always counts down 3…2…1 on screen (and again after 30 seconds without using them). While Boom works, moving the mouse or typing makes it step aside at once: the bar says "คุณกำลังใช้อยู่ Boom รอ" and Boom carries on by itself when you stop. The old 20-second question is gone. If the screen changed meanwhile, Boom looks again before its next step.
@@ -181,7 +207,7 @@ Tips: say the result you want and let GPT choose how. Add `send a screenshot of 
 
 ## 5. While Boom uses the screen
 
-Grey bar: Boom is only looking. Orange with a big 3 · 2 · 1 in the middle: Boom is about to use the mouse (only when you are using the PC). Blue: Boom is using mouse and keyboard; your clicks are held so they don't collide. Grey "waiting for the next step": use the PC freely. Hold **Esc** for one second to take control back at once.
+Grey bar: Boom is only looking. Orange with a big 3 · 2 · 1 in the middle: Boom is about to use the mouse. Blue: Boom is using mouse and keyboard, and makes way when you use the PC. Grey "waiting for the next step": use the PC freely. Hold **Esc** for one second to stop Boom until you choose to go on or cancel.
 
 Screen work is lighter and lands where it should: after each action the AI gets only the controls that changed, clicks work on drawing canvases (Paint), and the AI can search a window for a control by name. Drawing in Paint has its own know-how (`open Paint and draw a house with a sun`).
 
