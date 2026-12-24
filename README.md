@@ -4,6 +4,24 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.9.0
+
+- **Boom answers quickly on a busy PC.** Windows used to run Boom, and every program Boom starts, as low-priority work. While another program used the disk heavily, simple commands took several seconds and Boom Control could say "not ready" for a moment. Boom now runs at normal priority, like any other program.
+- **Stopping, restarting and updating Boom always end cleanly.** In 0.8.0 Boom sometimes stopped and then waited for you to confirm it, although nothing was wrong, so an update failed or Boom did not start after a PC restart. This version's setup deals with it by itself when it updates 0.8.0.
+- **Use Boom from Gemini on the web, run by Boom.** Set it up in steps, switch it on and off and see what is wrong in Boom Control → **แอป AI** → **Gemini Web** (section 9). It is off until you turn it on.
+- **The AI sees the real picture of a web page.** Before, the picture arrived as text no AI could read. It can now also ask for a phone's width or the whole page.
+- **Code the AI writes (`run_code`) can use temporary files in every language.** Before, such work failed or left files in your work folder.
+- **The AI is told when it calls a tool the wrong way.** An argument the tool does not have is named at once, and a tool that changes something does not run. Before, it was skipped without a word.
+- **Claude Code sees the beginning and the end of a long result**, and how to read the rest.
+- **Boom's terminal can use the Python packages you installed yourself**, such as numpy.
+- **The overview no longer offers to force-close Boom's own parts**, and lists the MCP servers Boom started by name.
+- **Text written to Excel stays as you asked.** Text that Excel likes to convert, such as `0812345678`, `1/2` or `TRUE`, stays text.
+- **An Excel write that differs no longer blocks the work.** When the cells read back differently, the AI sees which ones and corrects them. Before, the file stayed locked and could not be closed.
+- **The AI Apps page shows the real state of each app**: connected, needs reconnecting (with the reason) or removed from this PC, and when it was last used. Before, an app you had removed still read as connected.
+- **Boom Control keeps no old data.** Work folders and MCP servers you removed are no longer listed, the week's numbers change while the page is open, and the MCP update history names the right versions before and after.
+- **Your settings hold when another program has their file open.** If a backup or an antivirus held the file at the moment Boom read it, Strict could turn into Automation, and your protected windows, paired browsers with their site limits, know-how choices and engine choices were forgotten until Boom restarted. Boom now reads it again, and asks for approval until it can.
+- **Two apps can connect at the same moment.** One of them could be told that it was not connected.
+
 ## What's new in 0.8.0
 
 - **One blocked step no longer stops the whole screen.** When Boom cannot tell whether a press went through, it stops only what it must. The AI says why in the chat, so you see it on your phone too, and you unlock it in Boom Control.
@@ -276,6 +294,11 @@ Many apps have their own MCP, a way for an AI to use them directly. Add an app's
   - **Disconnect** on the same page removes Boom's entry and stops that app's access.
   - **Freebuff** asks you to approve Boom's entry in Freebuff before it runs it.
 - **Any other AI app:** Boom Control → **แอป AI** → **แอปอื่น**. Name it and press **สร้างการเชื่อมต่อ**: Boom shows the entry to copy into that app's MCP settings (its `mcpServers`), once. Restart the app. Each connection has its own key, its tasks show its name, and **ลบ** on the same page stops it.
+- **Gemini on the web:** it needs Tailscale (for this PC's public address) and your own Google client.
+  1. Boom Control → **แอป AI** → **Gemini Web** → **ตั้งค่าทีละขั้น** (set up in steps): do steps 1 to 3.
+  2. Press **เปิด** (on), turn on the Funnel, and add the address you get as an app in Gemini.
+
+  While it is on, the address can be reached from the internet, but only the Google accounts you name can use Boom; anyone else sees a sign-in page. Switch it off on the same page at any time. If you already run the old script bridge, one button moves it into Boom.
 - Grok and local LLMs are planned.
 
 ## 10. Help
