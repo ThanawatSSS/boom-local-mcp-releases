@@ -4,12 +4,20 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.9.5
+
+- **GPT sees the pictures Boom sends.** ChatGPT often loses the pictures of the first two calls of an answer before they reach the AI, so GPT used to say it saw none. Boom now keeps each picture, and GPT can look at the same one again by itself, without a new screenshot and without doing anything twice. The picture card in the chat always shows the whole picture.
+- **Gemini on the web sees pictures when you ask in Task Mode:** the screen, a window, a web page, and pictures from the apps you connected to Boom. In an ordinary chat Gemini still gives its AI no pictures; the AI now says so instead of guessing.
+- **Any app can tell you which version of Boom you have.** Just ask `Which version is Boom?` or `Check Boom's health`.
+- **The AI checks a local web page faster.** An ordinary page gives a picture of the whole page and one at a phone's width in about ten seconds. Before, it waited 40 seconds and gave none.
+- **Thai on the AI's check pictures is readable.** Before, it was drawn as boxes or question marks.
+
 ## What's new in 0.9.0
 
 - **Boom answers quickly on a busy PC.** Windows used to run Boom, and every program Boom starts, as low-priority work. While another program used the disk heavily, simple commands took several seconds and Boom Control could say "not ready" for a moment. Boom now runs at normal priority, like any other program.
 - **Stopping, restarting and updating Boom always end cleanly.** In 0.8.0 Boom sometimes stopped and then waited for you to confirm it, although nothing was wrong, so an update failed or Boom did not start after a PC restart. This version's setup deals with it by itself when it updates 0.8.0.
 - **Use Boom from Gemini on the web, run by Boom.** Set it up in steps, switch it on and off and see what is wrong in Boom Control → **แอป AI** → **Gemini Web** (section 9). It is off until you turn it on.
-- **The AI sees the real picture of a web page.** Before, the picture arrived as text no AI could read. It can now also ask for a phone's width or the whole page.
+- **The AI sees the real picture of a web page.** Before, the picture arrived as text no AI could read. It can now also ask for a phone's width or the whole page. (In Gemini on the web the AI sees pictures when you ask in Task Mode; in an ordinary chat it reads the page's text and sizes.)
 - **Code the AI writes (`run_code`) can use temporary files in every language.** Before, such work failed or left files in your work folder.
 - **The AI is told when it calls a tool the wrong way.** An argument the tool does not have is named at once, and a tool that changes something does not run. Before, it was skipped without a word.
 - **Claude Code sees the beginning and the end of a long result**, and how to read the rest.
@@ -297,6 +305,7 @@ Many apps have their own MCP, a way for an AI to use them directly. Add an app's
 - **Gemini on the web:** it needs Tailscale (for this PC's public address) and your own Google client.
   1. Boom Control → **แอป AI** → **Gemini Web** → **ตั้งค่าทีละขั้น** (set up in steps): do steps 1 to 3.
   2. Press **เปิด** (on), turn on the Funnel, and add the address you get as an app in Gemini.
+  3. For work where the AI must look at a picture, such as the screen or a web page, ask in Gemini's Task Mode: in an ordinary chat Gemini gives its AI no pictures.
 
   While it is on, the address can be reached from the internet, but only the Google accounts you name can use Boom; anyone else sees a sign-in page. Switch it off on the same page at any time. If you already run the old script bridge, one button moves it into Boom.
 - Grok and local LLMs are planned.
