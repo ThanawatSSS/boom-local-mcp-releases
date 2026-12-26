@@ -4,6 +4,16 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.9.11
+
+- **See who is working.** The bar on the screen, the frame around a window and a tag beside the pointer name the AI at work: the agent's name if it has one, else the model's, such as GPT-6 Luna, Claude Opus 5.6 or Gemini 4 Neon, else the app's.
+- **See where it works.** At every press Boom makes without your real mouse, while you are looking at that window, a drawn pointer travels to the place, with a ring at the press.
+- **Programs that draw their own window, such as Blender, can be used** with Boom's mouse and keyboard. Before, the keys had no effect. Now shortcuts, typed numbers and dragging with Shift held all work, and the AI is told which part of the window the pointer is over.
+- **GPT in Codex works on without stopping.** It sees why Boom refuses a command, corrects it by itself, and no longer stops to report half way.
+- **Several agents in one chat** each have their own task card and name.
+- **Boom no longer stops for a key you did not press.** It sometimes took the key Windows presses itself when a window is brought to the front for yours.
+- **Where the model's name comes from:** Codex, Claude Code and Antigravity already keep a record of your chats on your PC. Boom looks there for the model's and the agent's name alone, to show them on the screen. It does not store them or send them anywhere.
+
 ## What's new in 0.9.5
 
 - **GPT sees the pictures Boom sends.** ChatGPT often loses the pictures of the first two calls of an answer before they reach the AI, so GPT used to say it saw none. Boom now keeps each picture, and GPT can look at the same one again by itself, without a new screenshot and without doing anything twice. The picture card in the chat always shows the whole picture.
