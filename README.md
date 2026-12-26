@@ -4,6 +4,12 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.10.0
+
+- **One engine for everything, in Rust.** Boom's own browser, Computer Use, screenshots and recordings, and Excel now run on Boom's Rust programs alone. The three "Rust (experimental)" switches in Boom Control's settings are gone: there is nothing to choose. What you had chosen before needs no change.
+- **A part that stops comes back by itself.** If one of those programs ends in the middle of work, Boom starts it again at the next command. A press is never sent twice, and the AI is told what happened.
+- **Every press and every text passes the checks first.** The desktop program now takes input in one way only, with all the checks right before it.
+
 ## What's new in 0.9.11
 
 - **See who is working.** The bar on the screen, the frame around a window and a tag beside the pointer name the AI at work: the agent's name if it has one, else the model's, such as GPT-6 Luna, Claude Opus 5.6 or Gemini 4 Neon, else the app's.
