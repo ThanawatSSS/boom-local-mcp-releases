@@ -4,6 +4,20 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.12.0
+
+- **An AI reads the whole of a web page.** Before, it saw only the upper layers of a page: 10 of the 200 buttons and links on some sites, and nobody was told. Now it reads all of it, in parts, in Boom's own browser and in yours, and also sees the buttons a site makes from plain boxes.
+- **It is told the real reason when something cannot be done:** a read-only field, a date in the wrong form, an option that is not in the list, a banner that covers the button. Before, the answer was "timed out".
+- **A web page no longer opens other programs through Boom's browser.** A mail or Zoom link there used to start that program on your screen; now the AI is told where the link leads instead.
+- **A web page that asks "Are you sure?"** in Boom's own browser is told to the AI, together with what Boom answered (Cancel, unless the AI was told to say OK). OK to what cannot be undone, or to a payment, waits for your card. So does a "delete" or "pay" button in the middle of a larger part an AI presses.
+- **Text from older programs is read right.** A CSV from a Thai Windows or an old text file no longer comes out as ���. When an AI changes such a file, it stays as it was: the same encoding, the same line ends, and only the words that were asked for.
+- **Excel is told as you see it:** a cell with an error reads as that error, a date as a date, and a date an AI writes is a real date. One cell Excel refuses no longer stops the others. A workbook with a password is refused at once, without a password window on your screen.
+- **Commands say what went wrong.** The whole output of a failed command or test reaches the AI, `npm` and similar programs start, and Thai file names are Thai in Windows' own commands and in Git.
+- **Search looks everywhere:** in whole files, in deep folders and in every kind of text file. Files that hold passwords or keys stay unread.
+- **Read-only boxes stay as they are:** Boom no longer writes into a field its app has locked.
+- **While a game with anti-cheat is open** (VALORANT, also minimised), Windows takes no mouse or keyboard from Boom. The AI now tells you that; before, it said the result was unknown and stopped controlling the screen.
+- **The Boom extension in your browser updates itself** right after this update. You do nothing.
+
 ## What's new in 0.11.2
 
 - **A smaller download:** 86.5 MB in place of 120, and 234 MB installed in place of 303. Only programs and libraries that no part of Boom uses any more are gone.
