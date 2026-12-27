@@ -4,6 +4,13 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.11.0
+
+- **One set of safety rules.** What Boom never touches or always asks about on the screen and in its browser (bank and password windows, approval buttons, permanent deletion, payments) is kept in one place now, in Boom's Rust programs. The same rules hold when a command is read and again right before the press.
+- **No answer means no.** If the program that checks the rules cannot start, Boom does not do the command and says why. The next command starts the program again.
+- **Strict mode: a card on an AI chat page is for that one press**, as the card says. Before, approving it also let the AI use the mouse and keyboard in that app until the task ended.
+- **An AI's mistake is explained.** A position written wrongly gets an answer that says what to send, so the AI can correct it by itself.
+
 ## What's new in 0.10.0
 
 - **One engine for everything, in Rust.** Boom's own browser, Computer Use, screenshots and recordings, and Excel now run on Boom's Rust programs alone. The three "Rust (experimental)" switches in Boom Control's settings are gone: there is nothing to choose. What you had chosen before needs no change.
