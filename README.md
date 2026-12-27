@@ -4,6 +4,13 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.11.2
+
+- **A smaller download:** 86.5 MB in place of 120, and 234 MB installed in place of 303. Only programs and libraries that no part of Boom uses any more are gone.
+- **Replacing text in a Word document changes the file.** Before, `word_replace_text` said "changed" and changed nothing; now it reads the saved file again before it answers. If an AI has edited a Word document for you this way, look at the document once more.
+- **A task card knows when an app is closed,** such as Calculator.
+- **Pressing a control by its name works from the first call** after Boom starts, and **a file named without its folder** is deleted from the folder that was given.
+
 ## What's new in 0.11.0
 
 - **One set of safety rules.** What Boom never touches or always asks about on the screen and in its browser (bank and password windows, approval buttons, permanent deletion, payments) is kept in one place now, in Boom's Rust programs. The same rules hold when a command is read and again right before the press.
