@@ -4,6 +4,12 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.13.2
+
+- **A second Windows account on the same PC can have its own Boom.** Before, Setup stopped for the second account with `SETUP_STARTUP_TASK_FAILED`, and Boom did not start while the other account's was running. Each account now has its own start-up task, and Boom counts only its own account's programs. (Tested with a simulated second account.)
+- **Boom looks again before it decides not to start.** One moment in which another program could not be checked was enough to stop it. It now checks for two seconds, and if it still cannot start, Boom Control says why.
+- **The activity page shows what was missing:** when Boom restarted because it did not respond, and when you paused or stopped an AI that was using the screen.
+
 ## What's new in 0.13.1
 
 - **Showing an app an AI opened, from Boom Control, brings it to the front.** Before, Boom said a window was shown while Windows kept it hidden, and said there was none when it was only minimized.
