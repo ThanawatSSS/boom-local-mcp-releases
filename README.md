@@ -4,6 +4,11 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.13.1
+
+- **Showing an app an AI opened, from Boom Control, brings it to the front.** Before, Boom said a window was shown while Windows kept it hidden, and said there was none when it was only minimized.
+- **"Force close" on a Store app such as Calculator closes that app alone.** Before, it closed the windows of other Store apps, such as Settings, with it.
+
 ## What's new in 0.13.0
 
 - **An AI can press keys in Boom's own browser:** Enter, Escape, Tab, the arrows and single characters. A search field without a button and a notice that only Escape closes no longer end its work. A key is judged by what it does: Enter that sends a payment form waits for your card like the button itself. Copy, cut and paste stay yours.
