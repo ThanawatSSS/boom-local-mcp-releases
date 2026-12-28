@@ -4,6 +4,19 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.13.0
+
+- **An AI can press keys in Boom's own browser:** Enter, Escape, Tab, the arrows and single characters. A search field without a button and a notice that only Escape closes no longer end its work. A key is judged by what it does: Enter that sends a payment form waits for your card like the button itself. Copy, cut and paste stay yours.
+- **It can rest the mouse on something** to open a menu that shows only then.
+- **It can give a web page files from this PC.** To any site outside this PC that waits for your card, in Automation too. The card names the site and each file with its size and folder, and your yes holds for exactly these files and that site. Password files, keys and programs cannot be sent. What was sent, and where, is in your activity list.
+- **It finds every control of a long window or page.** Before, it searched the first 300 only, and on a very long page scrolled down it saw no buttons at all.
+- **ChatGPT is named** on the bar on your screen and on cards. Before, it said the app was unknown.
+- **A look at a window is about half as long,** so GPT has less to read and is quicker.
+- **A page with an advertisement or video that never finishes loading** no longer costs 5 to 10 seconds each time.
+- **Several AIs can use Boom's own browser at the same time.** Before, when one closed its browser, the others were told that theirs was gone too.
+- **A search field that changes itself when it is used** (Wikipedia's, for one) is found again.
+- **A task card without steps** can be finished.
+
 ## What's new in 0.12.0
 
 - **An AI reads the whole of a web page.** Before, it saw only the upper layers of a page: 10 of the 200 buttons and links on some sites, and nobody was told. Now it reads all of it, in parts, in Boom's own browser and in yours, and also sees the buttons a site makes from plain boxes.
