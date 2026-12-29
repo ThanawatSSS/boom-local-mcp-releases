@@ -4,6 +4,17 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.14.0
+
+- **A new page in Boom Control, "การใช้ AI" (AI use).** It shows how much of your Codex and Antigravity plan is left and when it starts again, and how much each app and model used today, in 7 and in 30 days. It reads the logs that Claude Code, Codex and OpenCode keep on this PC and spends no tokens. Boom keeps numbers and model names only, never text or project names.
+- **Several AIs use Boom's own browser at once without waiting for each other.** Before, a slow page of one AI held up all the others. Eight AIs doing the same job at the same time took 50 seconds; now about 20.
+- **Pages that load late after a press.** The AI sees the new page in its first answer. Before, it was told that nothing had changed.
+- **When you press something yourself and the page asks "are you sure?", the question waits for you** in a visible window of Boom's browser. Before, Boom answered Cancel at once.
+- **A program the AI writes (`run_code`) can press buttons in Boom's own browser.** If a press needs your approval, the program stops and waits for you.
+- **Antigravity gets all of Boom's answers.** Before, the results of running code and of other apps' MCP servers did not reach it, and long results were cut at half the room.
+- **Approval cards and the approval page are easier to read.** The approve button has its full width, and headlines can be read in dark mode.
+- **When Boom cannot stop or restart because a card waits for you, it says so,** with how many. Before, it said that a program was still working.
+
 ## What's new in 0.13.2
 
 - **A second Windows account on the same PC can have its own Boom.** Before, Setup stopped for the second account with `SETUP_STARTUP_TASK_FAILED`, and Boom did not start while the other account's was running. Each account now has its own start-up task, and Boom counts only its own account's programs. (Tested with a simulated second account.)
