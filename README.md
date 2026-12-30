@@ -4,6 +4,17 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.15.0
+
+- **Security: a program that an AI runs in Boom's sandbox is never given your whole user folder.** Before, when an AI asked for `C:\Users\<you>` as its work folder, its programs could read apps' sign-ins and keys there and change Boom's own settings. Update if you use code mode.
+- **Programs in the sandbox can reach the sites you allow.** You list them in Boom Control (Settings, Code mode), with ready sets for pip, npm and GitHub. The list is empty at first, and then nothing changes. Only https to these sites goes out; other sites, your home network and this PC stay closed. Boom shows what was refused, and only you can add it.
+- **npm and npx start in Boom's terminal.** Before, they stopped with an error about AppData.
+- **An approval says which app asks, and how Boom knows it:** by the app's own key, or only because the app said so through ChatGPT's Tunnel. It is on the card in the chat, in Boom Control, on the bar on the screen, on the local page and in the notification.
+- **When an AI asks you something (`ask_user`), Boom Control, the bar on the screen and the notification show the question itself.** Before, they showed only the reason.
+- **The tray icon's menu tells how much of each AI plan is left** and how often each app was used today. When 25% or less is left, the icon's text says so.
+- **`web_inspect` measures how the parts of a 3D page really meet:** which parts stand in each other and which hang in the air, on every page. Before, it called right joints wrong and missed real faults. When it could not measure everything, it says so.
+- **A red question on the screen stays red.** A `}` in the name of a button or an app could turn "hold Enter" into an ordinary question.
+
 ## What's new in 0.14.0
 
 - **A new page in Boom Control, "การใช้ AI" (AI use).** It shows how much of your Codex and Antigravity plan is left and when it starts again, and how much each app and model used today, in 7 and in 30 days. It reads the logs that Claude Code, Codex and OpenCode keep on this PC and spends no tokens. Boom keeps numbers and model names only, never text or project names.
