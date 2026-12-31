@@ -4,6 +4,14 @@ Boom lets ChatGPT work on your Windows PC: files, apps, the screen, browsers, Of
 
 > Full guide in Thai: [README_TH.md](README_TH.md) · What comes next: [ROADMAP.md](ROADMAP.md)
 
+## What's new in 0.16.0
+
+- **Another AI can look at 3D pages and web pages before you get them.** Choose whose eyes in Boom Control, Settings, "ตาที่สอง": Claude, Gemini through Antigravity, or Codex, under your own sign-in. When Boom's measurements find nothing more to mend, it takes 15 to 19 close pictures; that AI lists what is wrong and the AI that builds mends it, up to three rounds a file. In a blind test on four designs such a list brought the work from 2.5 to 7.25 out of 10. It is off until you choose. The pictures, the words of your task and the names of the parts go to that AI, and it uses your plan. It can do nothing else on your PC.
+- **`web_inspect` finds three more faults in 3D pages:** parts that hover over what should carry them, shapes one looks through, and surfaces that flicker. The AI cannot wave these off.
+- **Trying the buttons of a page no longer counts as checking it.** An AI that only pressed buttons was told "no notes" and reported the page as checked; now it is told to look at the model as well.
+- **Boom Control rests while it sits in the tray.** Started with Windows, it read its lists every few seconds as if you were looking. Approvals still reach you within about two seconds.
+- **Boom stops faster when several of its browsers are open.**
+
 ## What's new in 0.15.0
 
 - **Security: a program that an AI runs in Boom's sandbox is never given your whole user folder.** Before, when an AI asked for `C:\Users\<you>` as its work folder, its programs could read apps' sign-ins and keys there and change Boom's own settings. Update if you use code mode.
